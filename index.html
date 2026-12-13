@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My 7-day body reset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>LET’S GO! 🔥</h1>
+      <p>Every rep counts. Show up, tick it off, and watch it all add up.</p>
+      <div class="stats"><span>90 kg · 158 cm</span><span>Thighs · arms · belly · waist · back</span></div>
+    </div>
+    <svg class="fig hero" data-ex="walk" viewBox="0 0 220 170" width="170" height="131" aria-hidden="true"></svg>
+  </div>
+</header>
+<div class="wrap"><div class="wkc"><div><b id="wkTxt">0%</b><br><span>this week</span></div><div class="bar"><i id="wkBar"></i></div></div></div>
+<nav class="tabs"><div class="wrap"><div role="tablist">
+  <button role="tab" id="t-work" aria-selected="true">Plan</button>
+  <button role="tab" id="t-prog" aria-selected="false">Progress</button>
+</div></div></nav>
+
+<main class="wrap">
+<section id="p-work">
+  <div class="days" id="days" aria-label="Pick a day"></div>
+  <div class="dayhead">
+    <div class="motto" id="dMotto"></div><h2 id="dTitle"></h2><p id="dSub"></p>
+    <div class="dact"><button class="btn" id="resetDay">Reset day</button><button class="btn" id="resetWeek">Reset week</button><span class="cnt" id="dCnt"></span></div>
+    <div class="dprog"><i id="dBar"></i></div>
+  </div>
+  <h3 class="sec">Exercise</h3>
+  <ul class="list" id="exList"></ul>
+  <p style="color:var(--mute);font-size:14px;margin-top:14px">Rest 45–60 seconds between sets unless it says otherwise. Tap any exercise to see the moving demo, step-by-step form and easier/harder versions. The figures are simple guides; "Watch a video" opens real demos on YouTube.</p>
+  <h3 class="sec">Food</h3>
+  <div class="foodtop">
+    <p style="margin:0;color:var(--mute);font-size:15px">Aim for about <b style="color:var(--ink)">1,600–1,800 kcal</b> and <b style="color:var(--ink)">90–110 g protein</b>: plenty of food, no starving. Every day has its own meals. Tap Swap to change one; totals update. Can’t find something? Swap it, or use the closest thing you have.</p>
+    <div class="tot"><div><b id="kPlan">0</b><span>kcal planned</span></div><div><b id="pPlan">0 g</b><span>protein planned</span></div></div>
+    <div class="tbar" aria-hidden="true"><i id="kBar"></i><u style="left:76%"></u><u style="left:86%"></u></div>
+    <p style="font-size:13px;color:var(--mute);margin:6px 0 0">Dashed lines mark the 1,600–1,800 target. Eaten so far: <b id="kEat" style="color:var(--ink)">0</b> kcal.</p>
+    <div class="nolist" aria-label="Foods left out"><span>bananas</span><span>oats</span><span>canned tuna</span><span>spinach</span><span>broccoli</span><span>peas</span><span>green beans</span><span>cabbage</span><span>zucchini</span><span>raw tomato</span><span>chickpeas</span><span>avocado</span></div>
+    <div class="mact"><button class="btn" id="resetFood">Clear today's ticks &amp; water</button></div>
+  </div>
+  <ul class="list" id="meals"></ul>
+  <div class="card2"><h3>Water</h3><p style="margin:0;color:var(--mute);font-size:15px">8 or more cups a day; 10 on long walk days. Tap a cup each time you drink one.</p><div class="water" id="water"></div></div>
+</section>
+
+
+
+<section id="p-prog" hidden>
+  <div class="card2" style="margin-top:0">
+    <h3>Weekly check-in</h3>
+    <p style="margin:0;color:var(--mute);font-size:15px">Weigh in once a week, same day, morning, before eating. Measure your waist at the belly button. The tape often moves before the scale does.</p>
+    <form class="log" id="logForm">
+      <label>Weight (kg)<input id="lw" inputmode="decimal" placeholder="90"></label>
+      <label>Waist (cm)<input id="lc" inputmode="decimal" placeholder="optional"></label>
+      <button class="btn hot" type="submit">Save</button>
+    </form>
+    <table><thead><tr><th>Date</th><th>Weight</th><th>Waist</th><th></th></tr></thead><tbody id="logBody"></tbody></table>
+    <p id="logSum" style="margin:8px 0 0;font-weight:600"></p>
+  </div>
+  <div class="card2">
+    <h3>Cheap shopping list</h3>
+    <p style="margin:0;color:var(--mute);font-size:15px">Everything in the plan comes from these basics. Frozen chicken and frozen veg are as healthy as fresh and cost less.</p>
+    <ul class="groc" id="groc"></ul>
+  </div>
+  <div class="card2">
+    <h3>Easy rules</h3>
+    <ul style="margin:6px 0 0;padding-left:20px">
+      <li>Fill half your plate with veg, a quarter with protein (chicken, eggs, meat, yogurt), a quarter with rice, bread or potato.</li>
+      <li>Measure oil with a spoon: 1–2 teaspoons per meal. Oil is where most hidden calories hide.</li>
+      <li>Coffee: black, Arabic, or with milk and at most 1 teaspoon sugar. Save syrupy lattes for once a week.</li>
+      <li>Sugary juice and soda are the first things to cut. Swap to water, sparkling water or laban.</li>
+      <li>Snacking is fine. Pick from the snack list and you stay on track.</li>
+    </ul>
+  </div>
+  <div class="card2">
+    <h3>How to level up</h3>
+    <div class="steps">
+      <div><b>Weeks 1–2</b><span>Do 2 sets instead of 3. Walks 20–30 min at incline 3–6. Learn the form.</span></div>
+      <div><b>Weeks 3–4</b><span>All 3 sets. Walks up to 40 min at incline 5–8, speed 3.5–4 km/h.</span></div>
+      <div><b>Week 5+</b><span>Add weight (fuller bottles, backpack with books), lower slower (3 seconds down). Add 1–2 incline points on one walk day if your knees feel fine.</span></div>
+    </div>
+  </div>
+  <div class="card2">
+    <h3>The honest part about "target areas"</h3>
+    <p style="margin:0">Your body decides where fat leaves from, and it leaves from everywhere a little at a time. So this plan does two things together: the treadmill and food burn fat all over, and the targeted moves firm the muscles under your thighs, arms, belly and back. As the fat drops, those areas show the shape. Stick with it 8–12 weeks and you'll see it.</p>
+  </div>
+  <div class="card2">
+    <h3>Snatched waist & chest up</h3>
+    <ul style="margin:0;padding-left:20px">
+      <li><b>Waist:</b> deep-core moves (dead bug, plank, side plank) pull the belly in. Skip heavy weighted side bends; they can thicken the sides.</li>
+      <li><b>Chest up:</b> rows, W pulls and supermans strengthen your upper back so your shoulders sit back and your chest lifts. Push-ups and chest stretches finish the job.</li>
+      <li><b>All day:</b> stand tall, ribs down, shoulders back and down. Posture alone changes how your waist and chest look.</li>
+    </ul>
+  </div>
+  <div class="card2">
+    <h3>Treadmill rules</h3>
+    <ul style="margin:0;padding-left:20px">
+      <li>Don't hold the rails. If you need to hold on, lower the incline.</li>
+      <li>Stand tall, short steps, swing your arms.</li>
+      <li>Talk test: you should be breathing hard but still able to say a sentence.</li>
+      <li>Always 5 minutes flat to warm up and 5 to cool down.</li>
+    </ul>
+  </div>
+  <div class="card2">
+    <h3>Stay safe</h3>
+    <p style="margin:0">Stop if you feel chest pain, dizziness or sharp joint pain. Muscle burn and next-day soreness are normal. If you have a heart, blood-pressure, joint or other health condition, check with a doctor before starting. Sleep 7–9 hours; that's when your body recovers and burns fat best.</p>
+  </div>
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
